@@ -1,0 +1,2 @@
+- Pagina «Testi e foto del sito» ridotta a testi e foto, senza impostazioni tecniche: via il logo (resta quello del tema), via i menu a tendina delle gallerie e le caselle di Instagram, via i collegamenti a SEO, Menu e Messaggi. Le gallerie sono fisse e si riempiono in Media → Gestisci Gallerie: «Il negozio» (le prime due foto), «Galleria» (tutte) e «Instagram» (riserva). Gli ultimi post di Instagram sono sempre in diretta dal profilo del CMS. Restano 38 campi: titoli, frasi, 3 foto e i testi di pulsanti ed etichette.
+
