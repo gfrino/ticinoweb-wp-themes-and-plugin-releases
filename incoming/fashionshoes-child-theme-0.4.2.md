@@ -1,0 +1,2 @@
+- «Testi e foto del sito» ora ha solo ciò che la cliente deve poter cambiare: titolo, frase e foto della testata; frase delle collezioni e, per ogni collezione, nome, descrizione e foto; titolo, sottotitolo e testo del negozio; indirizzo, telefono ed email; i due orari (invernale per giorno, con pausa facoltativa, ed estivo) con i loro titoli. Via tutto il resto dalla pagina (testi di pulsanti, modulo e piè di pagina, titoli di Galleria e Instagram, seconda foto, foto dell'entrata): restano quelli del tema. Le collezioni non si aggiungono né si tolgono da qui.
+
