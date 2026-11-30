@@ -1,0 +1,4 @@
+- Editor visivo in ticinoWEB CMS → «Testi e foto del sito»: si vede il sito vero, si passa il mouse su un testo o una foto (si evidenzia con la sua etichetta), si clicca e si cambia in un pannello a destra con l'anteprima in tempo reale. Un solo pulsante «Salva» (con il conteggio delle modifiche da salvare), «Annulla le modifiche» e la vista Computer/Telefono. Si cambiano: titolo, frase e foto della testata; frase delle collezioni e nome, descrizione e foto di ogni collezione; titolo, sottotitolo e testo del negozio; indirizzo, telefono, email; i due orari. L'elenco a modulo resta come alternativa (`?vista=modulo`).
+- Dentro l'editor il sito non ha animazioni, barra di WordPress, banner cookie né collegamenti attivi; fuori dall'editor non cambia niente (i marcatori compaiono solo con il codice dell'editor, valido per chi può modificare le pagine).
+- Il salvataggio è parziale: si aggiorna solo ciò che è stato cambiato.
+
