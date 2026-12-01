@@ -1,0 +1,4 @@
+- Sposta il logo della marca in alto a sinistra sulla foto delle occasioni.
+- Mostra il logo della marca sulla foto dell’occasione al passaggio del mouse e con il focus da tastiera.
+- Include il pannello in vetro e i suoi contenuti nella stessa animazione della hero.
+- Racchiude i due servizi della hero in un pannello traslucido con riflessi e sfocatura dello sfondo.
