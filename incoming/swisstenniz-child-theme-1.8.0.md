@@ -1,0 +1,4 @@
+
+- IT: In Bacheca → Proposte funzioni c'è il pulsante «Aggiungi una proposta»: l'amministratore inserisce a mano una richiesta ricevuta per email o telefono, con titolo, descrizione e stato (di default «Pubblicate», così compare subito sul sito e si può votare). Serve perché finora le proposte potevano arrivare solo dal modulo pubblico. Stessi controlli del modulo (5–120 caratteri, niente titoli doppi), con messaggio verde o rosso.
+- EN: Dashboard → Feature requests has an «Add a suggestion» button: admins enter a request received by email or phone, with title, description and status (default «Published», so it shows on the site right away and can be voted on). Until now suggestions could only come from the public form. Same checks as the form (5–120 characters, no duplicate titles), with a green or red message.
+
