@@ -1,0 +1,4 @@
+- Prima versione: sito di presentazione di GestABLE su una pagina (sezione principale, funzioni, download per iPhone, Android, Mac e Windows, prezzi, installazione, FAQ del parent, contatto).
+- Header fisso con logo del CMS, menu e selettore lingue di tW Translate Plus; menu a scomparsa accessibile su telefono.
+- Footer con contatti e note legali del CMS, menu footer e riapertura delle preferenze cookie.
+- Font di sistema, nessuna libreria esterna, stile del banner cookie del parent.
