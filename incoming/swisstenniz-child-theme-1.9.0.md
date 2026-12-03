@@ -1,0 +1,4 @@
+
+- IT: Striscia dei loghi dei partner che scorrono lentamente, shortcode `[swisstenniz_partner_logos]` (in home sotto «Il nostro scopo»). I loghi e i link vengono dalla pagina «Partners»: quando si aggiunge un partner lì, la striscia si aggiorna da sola e la cache della home viene svuotata. Si ferma al passaggio del mouse e con la tastiera; con «riduci movimento» i loghi restano fermi e centrati. CSS caricato solo dove c'è lo shortcode. Etichetta «I nostri partner» in IT/EN/DE/FR.
+- EN: Slowly scrolling partner logos strip, shortcode `[swisstenniz_partner_logos]` (home page, below «Our purpose»). Logos and links come from the «Partners» page: adding a partner there updates the strip by itself and purges the home page cache. Pauses on hover and keyboard focus; with reduced motion the logos stay still and centred. CSS loaded only where the shortcode is used. «Our partners» label in IT/EN/DE/FR.
+
