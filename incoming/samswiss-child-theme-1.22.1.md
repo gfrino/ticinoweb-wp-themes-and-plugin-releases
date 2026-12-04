@@ -1,0 +1,1 @@
+Gastronomia e Carne/Pesce/Caseario: tutte le macchine nella stessa pagina, divise per tecnologia (termosigillatrici, flow-pack, pesatura/etichettatura/controllo, stretch, sottovuoto), nell'ordine indicato da SAM e senza paginazione. Testo conclusivo con contatto verkauf@samswiss.com nella pagina Gastronomia.
