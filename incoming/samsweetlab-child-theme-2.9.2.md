@@ -1,0 +1,4 @@
+
+- **Scorrimento fluido anche sui computer lenti e con il trackpad**: scorrendo, ogni titolo, testo e scheda che compariva costringeva il browser a ridisegnare la pagina intorno a sé, fotogramma per fotogramma. Ora, per il solo tempo del suo movimento, l'elemento viene messo su un piano a parte (`will-change`, classe `is-moving` messa e tolta da site.js) e il browser lo sposta senza ridisegnare il resto. Misurato sul sito: lavoro di disegno durante lo scorrimento −67% in home (2035 → 670 ms) e −95% nel catalogo (3068 → 143 ms). Animazioni, foto e colori restano identici.
+- **Lo scorrimento morbido non lavora più in doppio**: col trackpad scorre il browser, non Lenis, ma Lenis chiedeva lo stesso a ScrollTrigger di aggiornarsi a ogni evento di scorrimento, fuori dal ritmo dei fotogrammi. Ora lo chiede solo quando è davvero lui a muovere la pagina (rotella del mouse).
+
