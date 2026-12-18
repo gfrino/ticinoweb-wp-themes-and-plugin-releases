@@ -1,0 +1,16 @@
+- Il voto Google (5,0 da 233 recensioni) sta nel primo schermo, subito sotto la frase, e porta alla scheda Google.
+- Nuova fascia gialla sotto il primo schermo: il voto in grande e le recensioni degli allievi come biglietti appuntati, da scorrere col dito sul telefono. In home gli istruttori non ripetono le recensioni.
+- Testate color asfalto con la linea gialla di mezzeria che scorre mentre si scende; la striscia del primo schermo diventa gialla.
+- Corsi: passando sopra una riga si accende di giallo. Gli 8 passi sono collegati da un tratto di strada che si disegna.
+- Il voto conta fino al suo valore e le stelle si accendono una a una.
+- Link alle recensioni: dal Place ID, altrimenti dal link alla scheda Google del CMS.
+- Fila delle recensioni: il primo biglietto non è più tagliato a sinistra; frecce e contatore («3 / 6») sotto la fila quando c'è altro da scorrere.
+- Recensioni Google aggiornate da sole ogni giorno (stessa funzione del parent, solo con chiave API e Place ID).
+- Nuovo campo «Recensioni da non mostrare» (Personalizza → Istruttori e recensioni): nome dell'autore, una per riga.
+- Cifre del testo da Bricolage (solo 0-9, 6 KB): niente più zero barrato di Atkinson in telefoni, orari e indirizzi.
+- I link verso un punto della pagina («Date dei corsi ASA», «Date e iscrizione»…) ci arrivano scorrendo con un'animazione; rotella, dito o tastiera la fermano.
+- La mappa di Google si carica da sola quando ci si avvicina (prima serviva un clic o il consenso ai cookie di marketing).
+- Articoli: schema Article con la scuola come autore ed editore (gli articoli importati non hanno autore), titolo dell'articolo, descrizione, lingua e pagina; percorso (BreadcrumbList) anche negli articoli.
+- Iscrizione ai corsi ASA dal sito: «Iscriviti» apre un popup del sito (FABER-PIN, data di nascita, poi il modulo del gruppo con telefono ed email) e il server lo inoltra al portale ASA, che non si vede più. Solo gruppi in calendario, al massimo 12 richieste ogni 10 minuti per indirizzo, nessun dato salvato.
+- Date dei corsi ASA disegnate dal tema al posto del riquadro esterno: il server legge il calendario pubblico del portale (30 minuti in cache) e ogni gruppo diventa un biglietto con la data in grande, le lezioni, i posti liberi e «Iscriviti» (l'iscrizione resta nel portale, con il FABER-PIN). Senza date: invito a scrivere su WhatsApp; portale fuori uso: link al portale.
+
