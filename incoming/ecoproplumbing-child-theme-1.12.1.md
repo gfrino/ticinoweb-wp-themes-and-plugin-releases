@@ -1,0 +1,2 @@
+- **Fix**: Between 992 and 1280 px wide (small laptops, tablets in landscape) the menu ran out of the glass header bar: "About us" was already cut at 1024 px, and with the new "Blog" item "Contact" disappeared too. In that range the logo is 56 px tall instead of 80, the menu font 0.95rem and the gaps 1rem, so all seven items fit on one line down to 992 px, where the hamburger takes over. Wider screens are unchanged.
+
